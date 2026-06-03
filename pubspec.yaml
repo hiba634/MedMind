@@ -1,0 +1,39 @@
+name: medmind
+description: "A premium AI medicine management and pharmacy finder application."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  sqflite_common_ffi_web: ^0.4.0
+  shared_preferences: ^2.2.2
+  http: ^1.1.0
+  intl: ^0.18.1
+  google_fonts: ^6.1.0
+  mobile_scanner: ^3.5.2
+  uuid: ^4.2.1
+  image_picker: ^1.0.7
+  google_mlkit_text_recognition: ^0.13.0
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.0
+
+dependency_overrides:
+  flutter_plugin_android_lifecycle: ^2.0.6
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/alarm.mp3
