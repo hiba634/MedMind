@@ -1,5 +1,7 @@
 # MedMind – AI-Powered Medicine Management & Alert System
 
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-green?style=for-the-badge&logo=android)](https://github.com/hiba634/MedMind/releases/latest)
+
 MedMind is an advanced, student-led Final Year Project (FYP) mobile application built with **Flutter**. It is designed to assist users in managing their medication schedules, verifying prescriptions, and identifying potential drug allergies using **Groq AI (Llama 3)**.
 
 ---
